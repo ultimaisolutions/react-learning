@@ -3,9 +3,18 @@ import Greeting from './components/Greetings'
 import Card from './components/Card'
 import Navbar from './components/Navbar'
 import Counter from './components/Counter'
+import TodoList from './components/TodoList'
+import ThemeToggle from './components/ThemeToggle'
+import { useState } from 'react'
+
 
 function App() {
+  
+  const [isDark, setIsDark] = useState(false)
+  
   return (
+    <div className={isDark ? "dark-theme" : "light-theme"}>
+    <ThemeToggle isDark={isDark} setIsDark={setIsDark} />
     <div className="app">
       <Navbar />
       <h1>React Learning - Lesson 1</h1>
@@ -41,6 +50,10 @@ function App() {
         
       </div>
       <Counter/>
+      <div className="todo">
+        <TodoList/>
+      </div>
+    </div>
     </div>
   )
 }
