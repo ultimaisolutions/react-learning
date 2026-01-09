@@ -1,4 +1,4 @@
-import {useState} from 'react'
+import {useState, useEffect} from 'react'
 import TodoForm from './TodoForm';
 
 function TodoList(){
@@ -6,6 +6,13 @@ function TodoList(){
     const [todos, setTodos] = useState([]);     //Each todo is an object: {id, text, completed}
     const [filters, setFilter] = useState('all');
 
+    useEffect(() => {
+        
+        const activeTodos = todos.filter(todo => !todo.completed); //returns an array of active todos
+        const activeCount = activeTodos.length; //Counts the length of the active todos array that we've just retreived
+        
+        document.title = `${activeCount} tasks remaining`;
+    },[todos])
 
     function AddTodo(task){
         const newTodo = {

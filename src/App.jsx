@@ -6,6 +6,7 @@ import Counter from './components/Counter'
 import TodoList from './components/TodoList'
 import ThemeToggle from './components/ThemeToggle'
 import { useState } from 'react'
+import UserList from './components/UserList'
 
 
 function App() {
@@ -50,9 +51,15 @@ function App() {
         
       </div>
       <Counter/>
-      <div className="todo">
-        <TodoList/>
+      <div className="lists-container">
+        <div className="todo">
+          <TodoList/>
+        </div>
+        <div className="userlist-container">
+          <UserList/>
+        </div>
       </div>
+      
     </div>
     </div>
   )

@@ -158,16 +158,18 @@
   display: flex;
   flex-direction: column;
   align-items: center;
-  max-width: 400px;
+  width: 70%;
   margin: 0 auto;
   border-radius: 10px;
   margin-top: 1rem;
   background: linear-gradient(135deg, #34ee46, #15a817cb);
-  transition: transform 0.2s;
+  transition: transform 0.2s; 
+  outline: red 1px solid;
+  margin-bottom: 1rem;
 }
 
 .todo:hover{
-  transform: scale(1.05);
+  transform: scale(1.02);
 }
 
 .todo-buttons{
@@ -204,4 +206,50 @@
   flex-direction:row;
   align-items:flex-start;
   
+}
+
+.userlist-container{
+  /*display: flex;
+  flex-direction: column;*/
+  
+  gap: 16px;
+  align-items: center;
+/*margin: 0 auto;*/
+  border-radius: 10px;
+  margin-top: 1rem;
+  background: linear-gradient(135deg, #34ee46, #15a817cb);
+  transition: transform 0.2s;
+  outline: red 1px solid;
+  margin-bottom: 1rem;
+}
+
+.lists-container{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.userlist-container:hover{
+  transform: scale(1.02);
+}
+
+.user-entry{
+  outline: rgb(0, 0, 0) 2px solid;
+  border-radius: 20px;
+  width: 95%;
+  align-content: left;
+  padding: 0;
+  
+}
+
+.userlist ul{
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}
+.userlist li{
+  list-style: none;
+  margin: auto;
+
 }
