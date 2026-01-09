@@ -7,11 +7,11 @@ function ThemeSelection({isDark, setIsDark}){
 
     return(
         <>
-            <button 
+            <p
             className="toggleTheme-button"
             onClick={() => setIsDark(!isDark)}
             >{isDark ? "Dark" : "Light"}
-            </button>
+            </p>
         </>
     )
 }

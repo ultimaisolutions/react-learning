@@ -7,61 +7,30 @@ import TodoList from './components/TodoList'
 import ThemeToggle from './components/ThemeToggle'
 import { useState } from 'react'
 import UserList from './components/UserList'
-
+import { Routes, Route, Link } from 'react-router-dom'
+import ExercisePage from './pages/ExercisePage'
+import HomePage from './pages/HomePage'
 
 function App() {
   
   const [isDark, setIsDark] = useState(false)
   
   return (
-    <div className={isDark ? "dark-theme" : "light-theme"}>
-    <ThemeToggle isDark={isDark} setIsDark={setIsDark} />
-    <div className="app">
-      <Navbar />
-      <h1>React Learning - Lesson 1</h1>
-      <p>Ready to build your first component!</p>
-      <div className="greeting-container">
-        <Greeting name="John" age={25}/>
-        <Greeting name="James" age={23}/>
-        <Greeting name="Charlie" age={22}/>
-        <Greeting name="Ofek" age={25}/>
-        <Greeting name="Sharon" age={23}/>
-        <Greeting name="Joseph"/>
-      </div>
-
-      <div className="card-container">
-        <Card>
-          <h3>React</h3>
-          <p>A javasript library for building user interfaces</p>
-          <img src="https://via.placeholder.com/300x200/61dafb/ffffff?text=React" alt="react photo"></img>
-        </Card>
-
-        <Card>
-          <h3>Javascript</h3>
-          <p>The programming language of the web</p>
-          <img src="https://via.placeholder.com/300x200/f7df1e/333333?text=JavaScript" alt="JS photo"></img>
-        </Card>
+    <>
+      {/* Navigation */}
       
-        <Card>
-          <h3>CSS</h3>
-          <p>Style and design your web pages</p>
-          <img src="https://via.placeholder.com/300x200/264de4/ffffff?text=CSS" alt="css photo"></img>
-        </Card>
+      <nav className="nav">
+        <Link to="/">Home</Link>
+        <Link to="/exercises">Exercises</Link>
+        <ThemeToggle isDark={isDark} setIsDark={setIsDark} />
+      </nav>
 
-        
-      </div>
-      <Counter/>
-      <div className="lists-container">
-        <div className="todo">
-          <TodoList/>
-        </div>
-        <div className="userlist-container">
-          <UserList/>
-        </div>
-      </div>
-      
-    </div>
-    </div>
+      {/* Route definitions */}
+      <Routes>
+        <Route path="/" element={<HomePage isDark={isDark} setIsDark={setIsDark} />}/>
+        <Route path="/exercises" element={<ExercisePage/>}/>
+      </Routes>
+    </>  
   )
 }
 
