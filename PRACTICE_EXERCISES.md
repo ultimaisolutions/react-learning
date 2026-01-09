@@ -29,7 +29,7 @@ function Greeting({ name }) {
 
 ---
 
-### Exercise 1.1: Display a Product (Very Easy)
+### Exercise 1.1: Display a Product (Very Easy) - COMPLETED
 **File**: `src/exercises/Product.jsx`
 
 **Task**: Create a component that displays product information passed from a parent.
@@ -65,7 +65,7 @@ export default Product;
 
 ---
 
-### Exercise 1.2: Temperature Display (Easy)
+### Exercise 1.2: Temperature Display (Easy) - COMPLETED
 **File**: `src/exercises/Temperature.jsx`
 
 **Task**: Create a component that receives a temperature and unit, and displays it with color coding.
@@ -106,7 +106,7 @@ export default Temperature;
 
 ---
 
-### Exercise 1.3: User Card with Nested Data (Medium)
+### Exercise 1.3: User Card with Nested Data (Medium) - COMPLETED
 **File**: `src/exercises/UserCard.jsx`
 
 **Task**: Handle props that contain nested objects.
